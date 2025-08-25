@@ -79,7 +79,7 @@ This architecture highlights **asynchronous communication**, **loose coupling**,
 
 1. **Clone the repository:**
 
-git clone 
+git clone https://github.com/Shrasti0207/pi-shaped-scala-shrastigupta.git
 
 
 2. **Start RabbitMQ server:**
